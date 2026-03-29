@@ -110,17 +110,15 @@
     ]
   },
   "codegenConfig": {
-    "name": "PosedetectionViewSpec",
+    "name": "PoseDetectionSpec",
     "type": "all",
     "jsSrcsDir": "src",
     "android": {
       "javaPackageName": "com.posedetection"
     },
     "ios": {
-      "components": {
-        "PosedetectionView": {
-          "className": "PosedetectionView"
-        }
+      "componentProvider": {
+        "PoseDetection": "RCTPoseDetection"
       }
     }
   },

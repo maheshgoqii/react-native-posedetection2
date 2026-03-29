@@ -16,5 +16,11 @@ Pod::Spec.new do |s|
   s.source_files = "ios/**/*.{h,m,mm,swift,cpp}"
   s.private_header_files = "ios/**/*.h"
 
+  s.static_framework = true
+
+  s.dependency "MediaPipeTasksVision", "0.10.14"
+
+  s.resource = "ios/pose_landmarker_full.task"
+
   install_modules_dependencies(s)
 end
